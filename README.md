@@ -1,5 +1,6 @@
 # 💫 About Me:
-I am Sumant Kumar  a B.Tech Electronics and Communication Engineering student at VIT Bhopal with strong interests in IoT, machine learning, VLSI, and signal processing. I had hands-on experience building innovative projects such as a solar-powered wearable device for heart rate and SpO₂ monitoring, an IoT-based night patrolling robot using Raspberry Pi, and a smart water quality monitoring and alert system. Alongside his technical projects, he has completed certifications in machine learning, semiconductor fabrication, IoT, VLSI, and solution architecture.<br>Backend and core language:python , javascript ,c/c++,java,html,css<br>Framework:Express.Js,Django<br>Databases:MongoDb,Mysql<br>Devops:Git/Github
+I am Sumant Kumar  a B.Tech Electronics and Communication Engineering student at VIT Bhopal with strong interests in IoT, machine learning, VLSI, and signal processing. I had hands-on experience building innovative projects such as a solar-powered wearable device for heart rate and SpO₂ monitoring, an IoT-based night patrolling robot using Raspberry Pi, and a smart water quality monitoring and alert system
+.<br>Backend and core language:python , javascript ,c/c++,java,html,css<br>Framework:Express.Js,Django<br>Databases:MongoDb,Mysql<br>Devops:Git/Github
 
 
 ## 🌐 Socials:
