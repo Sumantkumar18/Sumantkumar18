@@ -1,7 +1,15 @@
 # 💫 About Me:
-I am Sumant Kumar  a B.Tech Electronics and Communication Engineering student at VIT Bhopal with strong interests in IoT, machine learning, VLSI, and signal processing. I had hands-on experience building innovative projects such as a solar-powered wearable device for heart rate and SpO₂ monitoring, an IoT-based night patrolling robot using Raspberry Pi, and a smart water quality monitoring and alert system
-.<br>Backend and core language:python , javascript ,c/c++,java,html,css<br>Framework:Express.Js,Django<br>Databases:MongoDb,Mysql<br>Devops:Git/Github
+I am Sumant Kumar, a B.Tech Electronics and Communication Engineering student at VIT Bhopal, passionate about building at the intersection of **hardware and software**. I have hands-on experience in **Full Stack Web Development** (MERN/PERN stack) with a strong foundation in **Embedded Systems, IoT, and FPGA design**.
 
+On the software side, I have built real-world projects including a **real-time video conferencing platform** (WebRTC + Socket.IO), a **vacation rental platform**, and a **trading simulation app**. On the hardware side, I have developed an **IoT-based night patrolling robot** (Raspberry Pi), a **solar-powered wearable health monitor**, a **smart water quality monitoring system**, and an **FPGA LED Sequencer** using Verilog on DE10-Lite.
+
+I am also an active competitive programmer with **200+ DSA problems** solved on LeetCode and GeeksforGeeks, and currently exploring **Machine Learning and AI**.<br/>
+**Backend:** Node.js, Express.js, Python, Flask, Django<br/>
+**Frontend:** React.js, Next.js, Tailwind CSS, HTML5, CSS3<br/>
+**Languages:** JavaScript, Python, C/C++, Java, SQL<br/>
+**Databases:** MongoDB, PostgreSQL, MySQL<br/>
+**Embedded:** Raspberry Pi, Arduino, IoT Sensors, Verilog/FPGA<br/>
+**DevOps:** Git, GitHub, Docker, Vercel, Render, AWS
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sumant-kumar-24919028a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumantinvisible18@gmail.com) 
