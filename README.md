@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/https://www.linkedin.com/in/sumant-kumar-24919028a/">
+  <a href="https://www.linkedin.com/in/sumant-kumarwork/">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:sumantinvisible18@gmail.com">
+  <a href="mailto:sumantkumar.workspace@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Sumantkumar18">
@@ -83,7 +83,7 @@ I'm a final-year **B.Tech Electronics and Communication Engineering** student at
 ---
 
 <p align="center">
-  <a href="https://linkedin.com/in/https://www.linkedin.com/in/sumant-kumar-24919028a/">
+  <a href="https://www.linkedin.com/in/sumant-kumarwork/">
     <img src="https://img.shields.io/badge/Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
   </a>
 </p>
@@ -94,4 +94,4 @@ I'm a final-year **B.Tech Electronics and Communication Engineering** student at
   </a>
 </p>
 
-<p align="center"><i>Proudly crafted with <a href="https://gprm.itsvg.in">GPRM</a> — enhanced by Claude</i></p>
+<p align="center"><i>Made With ❤️ ~ Sumant</i></p>
