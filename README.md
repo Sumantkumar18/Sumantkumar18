@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer | Embedded Systems & IoT Enthusiast | Competitive Programmer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C7B7&center=true&vCenter=true&width=600&lines=Building+at+the+intersection+of+Hardware+%26+Software;MERN+%2F+PERN+Stack+Developer;Embedded+Systems+%2B+IoT+%2B+FPGA;200%2B+DSA+Problems+Solved;Final+Year+ECE+Student+%40+VIT+Bhopal" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00C7B7&center=true&vCenter=true&width=750&height=40&lines=Building+at+the+intersection+of+Hardware+%26+Software;MERN+%2F+PERN+Stack+Developer;Embedded+Systems+%2B+IoT+%2B+FPGA;200%2B+DSA+Problems+Solved;Final+Year+ECE+Student+%40+VIT+Bhopal" alt="Typing SVG" />
 </p>
 
 <p align="center">
