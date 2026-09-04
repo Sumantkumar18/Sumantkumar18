@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Sumant Kumar 👋</h1>
-<h3 align="center">Full Stack Developer | Embedded Systems & IoT Enthusiast | Competitive Programmer</h3>
+<h3 align="center">Full Stack Developer | Systems & Embedded Engineering | Competitive Programmer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00C7B7&center=true&vCenter=true&width=750&height=40&lines=Building+at+the+intersection+of+Hardware+%26+Software;MERN+%2F+PERN+Stack+Developer;Embedded+Systems+%2B+IoT+%2B+FPGA;200%2B+DSA+Problems+Solved;Final+Year+ECE+Student+%40+VIT+Bhopal" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00C7B7&center=true&vCenter=true&width=750&height=40&lines=Building+at+the+intersection+of+Hardware+%26+Software;MERN+%2F+PERN+Stack+Developer;Cryptography+%2B+Systems+Programming+in+C%2B%2B;Embedded+Systems+%2B+IoT+%2B+FPGA;200%2B+DSA+Problems+Solved;Final+Year+ECE+Student+%40+VIT+Bhopal" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -21,12 +21,12 @@
 
 ### 💫 About Me
 
-I'm a final-year **B.Tech Electronics and Communication Engineering** student at **VIT Bhopal**, passionate about building at the intersection of **hardware and software**. I bring hands-on experience in **Full Stack Web Development** (MERN/PERN) alongside a strong foundation in **Embedded Systems, IoT, and FPGA design** — a combination that lets me think in both circuits and code.
+I'm a final-year **B.Tech Electronics and Communication Engineering** student at **VIT Bhopal**, passionate about building at the intersection of **hardware and software**. I bring hands-on experience in **Full Stack Web Development** (MERN/PERN) alongside systems-level **C++ engineering** — cryptography, concurrent data structures, and network protocol analysis — plus a strong foundation in **Embedded Systems, IoT, and FPGA design**.
 
+- 🔐 On the **systems side**, I've built an offline UPI payment engine using hybrid RSA/AES-GCM encryption and atomic idempotency, a vector database from scratch in C++ with a working RAG pipeline, and a multi-threaded Deep Packet Inspection engine that classifies encrypted traffic by TLS SNI.
 - 🔭 On the **software side**, I've built a real-time video conferencing platform (WebRTC + Socket.IO), a vacation rental marketplace, and a trading simulation app.
 - ⚡ On the **hardware side**, I've engineered an IoT-based night patrolling robot (Raspberry Pi), a solar-powered wearable health monitor, a smart water quality monitoring system, and an FPGA LED Sequencer in Verilog on DE10-Lite.
 - 🧠 I'm an active **competitive programmer** with **200+ DSA problems** solved across LeetCode and GeeksforGeeks.
-- 🌱 Currently exploring **Machine Learning and AI**, and applying it to real-world tools (like an LLM-powered resume analyzer).
 - 🎯 Actively seeking **Full Stack / SDE / Software Developer** roles and internships where I can ship end-to-end products.
 
 ---
@@ -40,10 +40,10 @@ I'm a final-year **B.Tech Electronics and Communication Engineering** student at
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 **Backend & Databases**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring Boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Embedded / Hardware**
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Verilog/FPGA](https://img.shields.io/badge/-Verilog%2FFPGA-2C3E50?style=for-the-badge)
+**Systems & Embedded**
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Verilog/FPGA](https://img.shields.io/badge/-Verilog%2FFPGA-2C3E50?style=for-the-badge) ![Ollama](https://img.shields.io/badge/-Ollama-000000?style=for-the-badge)
 
 **DevOps & Tools**
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%23000000.svg?style=for-the-badge&logo=render&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
@@ -54,6 +54,9 @@ I'm a final-year **B.Tech Electronics and Communication Engineering** student at
 
 | Project | Description | Stack |
 |---|---|---|
+| 🔐 **[UPI Without Internet](https://github.com/Sumantkumar18/UPI_Without_Internet)** | Offline UPI payment engine routing encrypted transactions through a simulated Bluetooth mesh; hybrid RSA-OAEP + AES-256-GCM encryption, atomic idempotency, and TTL-based replay protection | Java · Spring Boot · Cryptography |
+| 🧠 **[VectorDB-RAG](https://github.com/Sumantkumar18/VectorDB-RAG)** | Vector database built from scratch in C++ — HNSW, KD-Tree, and Brute Force search side by side, plus a full local RAG pipeline powered by Ollama (no cloud dependency) | C++ · HNSW · Ollama |
+| 📡 **[Packet Analyzer](https://github.com/Sumantkumar18/Packet-Analyzer-DPI)** | Multi-threaded Deep Packet Inspection engine that classifies and blocks encrypted HTTPS traffic by extracting TLS SNI fields from raw PCAP captures | C++ · Multi-threading · Networking |
 | 🎥 **CNSTNCY** | Real-time video conferencing platform with WebRTC, Socket.IO, JWT auth, MongoDB Atlas — deployed on Render | Node.js · React · WebRTC · Socket.IO |
 | 🏡 **WanderLust** | Full-stack vacation rental marketplace with listing, booking, and review flows | MERN / PERN |
 | 📈 **Zerodha Clone** | Trading simulation app replicating core stockbroking UX | MERN / PERN |
